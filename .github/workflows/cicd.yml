@@ -9,8 +9,8 @@ on:
 on:
   push:
    branches:[main]
-   paths: 
-    _'**html'
+  # paths: 
+   # _'**html'
 
 permissions:
   contents: read
