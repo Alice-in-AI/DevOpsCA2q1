@@ -6,9 +6,9 @@ on:
     paths:
       - '**.html' # Only triggers if an HTML file is added or modified
 
-on:
-  push:
-   branches:[main]
+#on:
+ # push:
+  # branches:[main]
   # paths: 
    # _'**html'
 
